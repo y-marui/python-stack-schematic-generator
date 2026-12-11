@@ -1,3 +1,8 @@
+---
+description: AI ツール向けの共通コンテキスト。python-stack-schematic-generator（matplotlib で多層膜スタックの模式図を描く Python ライブラリ）の概要と主要ディレクトリ、参照順序、適用中の憲章、テスト・依存に関するプロジェクト固有の規則、AI ツールの担当、禁止事項を定める。
+read_when: セッション開始時、およびプロジェクト固有のルールを確認・追記するとき。
+---
+
 # AI_CONTEXT.md
 
 ## Project Overview
